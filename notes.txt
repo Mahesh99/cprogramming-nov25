@@ -1,0 +1,41 @@
+Programming?
+set of instructions to the machine/computer to perform a specific task
+
+C, C++, Java, PYthon..etc
+C - first high level programming language
+
+Binary or machine language - 1011010 0100010000101111 11101
+Assembly language - Nuemonic 2,3 add
+High level language - human readable
+
+printf() is a built-in function. it prints the text to standard output
+terminal/cmd/console
+
+formatters
+%d,%f,%c,%s
+
+
+Comments
+A line that is ignored by C 
+Code readability 
+2 types
+1. single line - //
+2. multiline - /* */
+
+
+C program structure
+
+#include<stdio.h>
+//preprocessor directives
+
+//main is the entry point of your program
+int main() {
+    //statements
+    return 0;
+}
+
+variable name is case sensitive
+Variable naming rules
+1. It can contain alphanumerics and underscore(_)
+2. It should not start with a number
+3. it should not be a c keyword(reserved words)
